@@ -58,7 +58,7 @@ class RunJobCommand extends Command
      *
      * @return int|void|null
      */
-    public function execute(InputInterface $input, OutputInterface $output)
+    public function execute(InputInterface $input, OutputInterface $output): int
     {
         $options = new Options(
             $input->getOption('delay'),
